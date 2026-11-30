@@ -1,10 +1,24 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
-</head>
-<body>
-$END$
-</body>
-</html>
+{% extends "base.html" %}
+
+{% block content %}
+  <h1>{{ dish.name }}</h1>
+  <p><strong>Type:</strong> {{ dish.dish_type.name }}</p>
+  <p><strong>Price:</strong> {{ dish.price }}</p>
+  <p><strong>Description:</strong> {{ dish.description }}</p>
+
+  <h2>Cooks</h2>
+  {% if dish.cooks.all %}
+    <ul>
+      {% for cook in dish.cooks.all %}
+        <li>
+          <a href="{% url 'kitchen:cook-detail' pk=cook.id %}">
+            {{ cook.username }}
+          </a>
+          ({{ cook.first_name }} {{ cook.last_name }})
+        </li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p>No cooks yet.</p>
+  {% endif %}
+{% endblock %}

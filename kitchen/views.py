@@ -14,9 +14,21 @@ class DishListView(generic.ListView):
     paginate_by = 2
 
 
+class DishDetailView(generic.DetailView):
+    model = Dish
+    queryset = Dish.objects.select_related("dish_type").prefetch_related(
+        "cooks"
+    )
+
+
 class CookListView(generic.ListView):
     model = Cook
     paginate_by = 2
+
+
+class CookDetailView(generic.DetailView):
+    model = Cook
+    queryset = Cook.objects.prefetch_related("dishes__dish_type")
 
 
 def index(request):
@@ -26,3 +38,5 @@ def index(request):
         "num_dish_types": DishType.objects.count(),
     }
     return render(request, "kitchen/index.html", context=context)
+
+
