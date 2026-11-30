@@ -50,7 +50,7 @@ MIDDLEWARE = [
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
 ]
 
-ROOT_URLCONF = 'kitchen.urls'
+ROOT_URLCONF = 'kitchen_service.urls'
 
 TEMPLATES = [
     {
