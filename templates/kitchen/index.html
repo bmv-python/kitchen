@@ -1,10 +1,8 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
-</head>
-<body>
-$END$
-</body>
-</html>
+{% extends "base.html" %}
+
+{% block content %}
+  <h1>Kitchen service</h1>
+  <p>Cooks: {{ num_cooks }}</p>
+  <p>Dishes: {{ num_dishes }}</p>
+  <p>Dish types: {{ num_dish_types }}</p>
+{% endblock %}
