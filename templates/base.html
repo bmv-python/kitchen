@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>
     {% block title %}
       Kitchen service
@@ -13,8 +14,18 @@
   >
 </head>
 <body>
-  {% block content %}
-
-  {% endblock %}
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-md-2 mt-3">
+        {% block sidebar %}
+          {% include "includes/sidebar.html" %}
+        {% endblock %}
+      </div>
+      <div class="col-md-10">
+        {% block content %}
+        {% endblock %}
+      </div>
+    </div>
+  </div>
 </body>
 </html>

@@ -1,10 +1,20 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
-</head>
-<body>
-$END$
-</body>
-</html>
+{% extends "base.html" %}
+
+{% block content %}
+  <h1>Dish types</h1>
+  {% if dishtype_list %}
+    <table class="table">
+      <tr>
+        <th>Name</th>
+      </tr>
+      {% for dish_type in dishtype_list %}
+        <tr>
+          <td>{{ dish_type.name }}</td>
+        </tr>
+      {% endfor %}
+    </table>
+  {% else %}
+    <p>There are no dish types yet.</p>
+  {% endif %}
+  {% include "includes/pagination.html" %}
+{% endblock %}
