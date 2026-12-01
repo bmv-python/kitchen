@@ -1,7 +1,13 @@
 {% extends "base.html" %}
 
 {% block content %}
-  <h1>{{ dish.name }}</h1>
+  <h1>
+  {{ dish.name }}
+    <a href="{% url 'kitchen:dish-update' pk=dish.id %}"
+       class="btn btn-secondary">Update</a>
+    <a href="{% url 'kitchen:dish-delete' pk=dish.id %}"
+       class="btn btn-danger">Delete</a>
+  </h1>
   <p><strong>Type:</strong> {{ dish.dish_type.name }}</p>
   <p><strong>Price:</strong> {{ dish.price }}</p>
   <p><strong>Description:</strong> {{ dish.description }}</p>

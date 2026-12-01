@@ -1,7 +1,12 @@
 {% extends "base.html" %}
 
 {% block content %}
-  <h1>Dish types</h1>
+  <h1>
+    Dish types
+    <a href="{% url "kitchen:dish-type-create" %}" class="btn btn-primary">
+      Create
+    </a>
+  </h1>
   {% if dishtype_list %}
     <table class="table">
       <tr>
@@ -10,8 +15,13 @@
       {% for dish_type in dishtype_list %}
         <tr>
           <td>{{ dish_type.name }}</td>
+        <td>
+          <a href="{% url 'kitchen:dish-type-update' pk=dish_type.id %}">Update</a>
+          <a href="{% url 'kitchen:dish-type-delete' pk=dish_type.id %}">Delete</a>
+        </td>
         </tr>
       {% endfor %}
+
     </table>
   {% else %}
     <p>There are no dish types yet.</p>
