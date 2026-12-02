@@ -21,8 +21,12 @@
         <tr>
           <td>{{ dish_type.name }}</td>
         <td>
-          <a href="{% url 'kitchen:dish-type-update' pk=dish_type.id %}">Update</a>
-          <a href="{% url 'kitchen:dish-type-delete' pk=dish_type.id %}">Delete</a>
+          <a href="{% url 'kitchen:dish-type-update' pk=dish_type.id %}" class="btn btn-sm btn-secondary">
+            Update
+          </a>
+          <a href="{% url 'kitchen:dish-type-delete' pk=dish_type.id %}" class="btn btn-sm btn-danger">
+            Delete
+          </a>
         </td>
         </tr>
       {% endfor %}
