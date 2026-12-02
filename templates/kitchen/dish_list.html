@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% load crispy_forms_tags %}
+
+{% block content %}
+  <h1>
+    Dishes
+    <a href="{% url 'kitchen:dish-create' %}" class="btn btn-primary">
+      Create
+    </a>
+  </h1>
+  <form method="get" action="" class="form-inline mb-3">
+    {{ search_form|crispy }}
+    <input type="submit" value="Search" class="btn btn-secondary ml-2">
+  </form>
+  {% if dish_list %}
+    <table class="table">
+      <tr>
+        <th>Name</th>
+        <th>Type</th>
+        <th>Price</th>
+      </tr>
+      {% for dish in dish_list %}
+        <tr>
+          <td>
+            <a href="{% url 'kitchen:dish-detail' pk=dish.id %}">{{ dish.name }}</a>
+          </td>
+          <td>{{ dish.dish_type.name }}</td>
+          <td>{{ dish.price }}</td>
+        </tr>
+      {% endfor %}
+    </table>
+  {% else %}
+    <p>There are no dishes yet.</p>
+  {% endif %}
+  {% include "includes/pagination.html" %}
+{% endblock %}
