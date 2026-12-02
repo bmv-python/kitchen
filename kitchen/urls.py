@@ -6,8 +6,16 @@ from kitchen.views import (
     DishListView,
     CookListView,
     DishDetailView,
-    CookDetailView, DishTypeCreateView, DishTypeUpdateView, DishTypeDeleteView, DishCreateView, DishUpdateView,
-    DishDeleteView, CookCreateView, CookUpdateView, CookDeleteView,
+    CookDetailView,
+    DishTypeCreateView,
+    DishTypeUpdateView,
+    DishTypeDeleteView,
+    DishCreateView,
+    DishUpdateView,
+    DishDeleteView,
+    CookCreateView,
+    CookUpdateView,
+    CookDeleteView,
 )
 
 urlpatterns = [

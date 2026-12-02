@@ -8,9 +8,13 @@
       Create
     </a>
   </h1>
-  <form method="get" action="" class="form-inline mb-3">
+  <form method="get" action="" class="form-inline mb-3 d-flex justify-content-end">
     {{ search_form|crispy }}
-    <input type="submit" value="Search" class="btn btn-secondary ml-2">
+    <div class="input-group-append">
+      <button class="btn btn-secondary" type="submit">
+        <i class="fas fa-search fa-sm"></i>
+      </button>
+    </div>
   </form>
   {% if dishtype_list %}
     <table class="table">

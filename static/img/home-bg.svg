@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14323b"/>
+      <stop offset="1" stop-color="#2b5560"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.18" r="0.55">
+      <stop offset="0" stop-color="#e8743b" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#e8743b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+
+  <!-- plates -->
+  <g fill="none" stroke="#f6ead7" stroke-opacity="0.16" stroke-width="6">
+    <circle cx="1240" cy="250" r="190"/>
+    <circle cx="1240" cy="250" r="130"/>
+    <circle cx="250" cy="700" r="150"/>
+    <circle cx="250" cy="700" r="98"/>
+    <circle cx="1450" cy="780" r="110"/>
+  </g>
+
+  <!-- warm accents -->
+  <circle cx="1240" cy="250" r="70" fill="#e8743b" fill-opacity="0.22"/>
+  <circle cx="250" cy="700" r="46" fill="#e8743b" fill-opacity="0.2"/>
+
+  <!-- fork -->
+  <g transform="translate(150 90) rotate(-22)" fill="none" stroke="#f6ead7"
+     stroke-opacity="0.2" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 0 V92 M26 0 V92 M52 0 V92"/>
+    <path d="M0 92 Q26 138 52 92"/>
+    <path d="M26 128 V380"/>
+  </g>
+
+  <!-- knife -->
+  <g transform="translate(430 60) rotate(14)" stroke="#f6ead7" stroke-opacity="0.2"
+     stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 0 C46 40 46 170 0 250 Z" fill="#f6ead7" fill-opacity="0.08"/>
+    <path d="M0 250 V430" fill="none"/>
+  </g>
+
+  <!-- pot with steam -->
+  <g transform="translate(720 560)" fill="none" stroke="#f6ead7" stroke-opacity="0.2"
+     stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="60" width="240" height="150" rx="22"/>
+    <path d="M-12 60 H252"/>
+    <circle cx="120" cy="38" r="12"/>
+    <path d="M0 100 H-34 M240 100 H274"/>
+    <path d="M70 18 q-18 -22 0 -44 t0 -44"/>
+    <path d="M170 18 q-18 -22 0 -44 t0 -44"/>
+  </g>
+
+  <!-- scattered peppercorns -->
+  <g fill="#f6ead7" fill-opacity="0.14">
+    <circle cx="610" cy="330" r="6"/>
+    <circle cx="660" cy="372" r="4"/>
+    <circle cx="900" cy="120" r="5"/>
+    <circle cx="980" cy="180" r="7"/>
+    <circle cx="1030" cy="520" r="5"/>
+    <circle cx="1350" cy="520" r="6"/>
+    <circle cx="520" cy="820" r="5"/>
+    <circle cx="90" cy="450" r="6"/>
+    <circle cx="1530" cy="420" r="4"/>
+  </g>
+</svg>
