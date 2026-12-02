@@ -1,30 +1,51 @@
-<ul class="sidebar-nav list-group">
-  {% if user.is_authenticated %}
-    <li class="list-group-item">User: {{ user.get_username }}</li>
-    <li class="list-group-item">
-      <form method="post" action="{% url 'logout' %}">
-        {% csrf_token %}
-        <button type="submit" class="btn btn-link p-0">Logout</button>
-      </form>
-    </li>
-  {% else %}
-    <li class="list-group-item">
-      <a href="{% url 'login' %}?next={{ request.path }}">Login</a>
-    </li>
-  {% endif %}
+<ul class="navbar-nav bg-gradient-primary sidebar sidebar-dark accordion" id="accordionSidebar">
 
-  <br>
+  <a class="sidebar-brand d-flex align-items-center justify-content-center"
+     href="{% url 'kitchen:index' %}">
+    <div class="sidebar-brand-icon">
+      <i class="fas fa-utensils"></i>
+    </div>
+    <div class="sidebar-brand-text mx-3">Kitchen</div>
+  </a>
 
-  <li class="list-group-item">
-    <a href="{% url 'kitchen:index' %}">Home</a>
+  <hr class="sidebar-divider my-0">
+
+  <li class="nav-item {% if request.path == '/' %}active{% endif %}">
+    <a class="nav-link" href="{% url 'kitchen:index' %}">
+      <i class="fas fa-fw fa-home"></i>
+      <span>Home</span>
+    </a>
   </li>
-  <li class="list-group-item">
-    <a href="{% url 'kitchen:dish-type-list' %}">Dish types</a>
+
+  <hr class="sidebar-divider">
+
+  <div class="sidebar-heading">Menu</div>
+
+  <li class="nav-item {% if '/dish-types/' in request.path %}active{% endif %}">
+    <a class="nav-link" href="{% url 'kitchen:dish-type-list' %}">
+      <i class="fas fa-fw fa-tags"></i>
+      <span>Dish types</span>
+    </a>
   </li>
-  <li class="list-group-item">
-    <a href="{% url 'kitchen:dish-list' %}">Dishes</a>
+
+  <li class="nav-item {% if '/dishes/' in request.path %}active{% endif %}">
+    <a class="nav-link" href="{% url 'kitchen:dish-list' %}">
+      <i class="fas fa-fw fa-hamburger"></i>
+      <span>Dishes</span>
+    </a>
   </li>
-  <li class="list-group-item">
-    <a href="{% url 'kitchen:cook-list' %}">Cooks</a>
+
+  <li class="nav-item {% if '/cooks/' in request.path %}active{% endif %}">
+    <a class="nav-link" href="{% url 'kitchen:cook-list' %}">
+      <i class="fas fa-fw fa-users"></i>
+      <span>Cooks</span>
+    </a>
   </li>
+
+  <hr class="sidebar-divider d-none d-md-block">
+
+  <div class="text-center d-none d-md-inline">
+    <button class="rounded-circle border-0" id="sidebarToggle"></button>
+  </div>
+
 </ul>

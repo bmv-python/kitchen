@@ -6,6 +6,7 @@ from kitchen.models import Cook, Dish, DishType
 
 admin.site.unregister(Group)
 
+
 @admin.register(Cook)
 class CookAdmin(UserAdmin):
     list_display = UserAdmin.list_display + ("years_of_experience",)

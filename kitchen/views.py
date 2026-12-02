@@ -5,7 +5,14 @@ from django.urls import reverse_lazy
 from django.views import generic
 
 from kitchen.models import Cook, Dish, DishType
-from kitchen.forms import DishForm, CookCreationForm, CookUpdateForm, DishTypeSearchForm, DishSearchForm, CookSearchForm
+from kitchen.forms import (
+    DishForm,
+    CookCreationForm,
+    CookUpdateForm,
+    DishTypeSearchForm,
+    DishSearchForm,
+    CookSearchForm
+)
 
 
 class DishTypeListView(LoginRequiredMixin, generic.ListView):
@@ -137,5 +144,3 @@ def index(request):
         "num_dish_types": DishType.objects.count(),
     }
     return render(request, "kitchen/index.html", context=context)
-
-
