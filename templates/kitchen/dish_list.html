@@ -4,9 +4,11 @@
 {% block content %}
   <h1>
     Dishes
-    <a href="{% url 'kitchen:dish-create' %}" class="btn btn-primary">
-      Create
-    </a>
+    {% if user.is_staff %}
+      <a href="{% url 'kitchen:dish-create' %}" class="btn btn-primary">
+        Create
+      </a>
+    {% endif %}
   </h1>
   <form method="get" action="" class="form-inline mb-3 d-flex justify-content-end">
     {{ search_form|crispy }}
