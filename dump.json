@@ -1,0 +1,190 @@
+[
+{
+    "model": "kitchen.dishtype",
+    "pk": 1,
+    "fields": {
+        "name": "Biscuits"
+    }
+},
+{
+    "model": "kitchen.dishtype",
+    "pk": 2,
+    "fields": {
+        "name": "Bread"
+    }
+},
+{
+    "model": "kitchen.dishtype",
+    "pk": 3,
+    "fields": {
+        "name": "Cakes"
+    }
+},
+{
+    "model": "kitchen.dishtype",
+    "pk": 4,
+    "fields": {
+        "name": "Pasta"
+    }
+},
+{
+    "model": "kitchen.dishtype",
+    "pk": 5,
+    "fields": {
+        "name": "Desserts"
+    }
+},
+{
+    "model": "kitchen.dishtype",
+    "pk": 6,
+    "fields": {
+        "name": "Pizza"
+    }
+},
+{
+    "model": "kitchen.dishtype",
+    "pk": 7,
+    "fields": {
+        "name": "Curries"
+    }
+},
+{
+    "model": "kitchen.dishtype",
+    "pk": 8,
+    "fields": {
+        "name": "Soups"
+    }
+},
+{
+    "model": "kitchen.cook",
+    "pk": 1,
+    "fields": {
+        "password": "pbkdf2_sha256$1500000$plkgIxQ23Mb8KnBNhDSJul$wdsm7n1IhLdghPgHXuu80tB8rbXrDzzRHnVNxpNCsIw=",
+        "last_login": "2026-12-03T08:49:51.890Z",
+        "is_superuser": true,
+        "username": "admin",
+        "first_name": "",
+        "last_name": "",
+        "email": "admin@admin.admin",
+        "is_staff": true,
+        "is_active": true,
+        "date_joined": "2026-11-30T09:40:45.133Z",
+        "years_of_experience": 1,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "kitchen.cook",
+    "pk": 2,
+    "fields": {
+        "password": "!TzZZYIc44hQVwaGobiwXAXw6fSIUNQCTkp4hzbdp",
+        "last_login": null,
+        "is_superuser": false,
+        "username": "Sasha",
+        "first_name": "Oleksandr",
+        "last_name": "Shevchenko",
+        "email": "sasha@gmail.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2026-11-30T09:50:41Z",
+        "years_of_experience": 5,
+        "groups": [],
+        "user_permissions": [
+            29,
+            30,
+            31,
+            32
+        ]
+    }
+},
+{
+    "model": "kitchen.cook",
+    "pk": 3,
+    "fields": {
+        "password": "pbkdf2_sha256$1500000$ShaC7UjaP2wHCzPAZVySTZ$IpCCmr6XfdQcNdgco5bHM2Qc3ygDYK9JVODYcVah9M8=",
+        "last_login": null,
+        "is_superuser": false,
+        "username": "Oleg",
+        "first_name": "Oleh",
+        "last_name": "Sidorenko",
+        "email": "",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2026-12-01T10:00:58.043Z",
+        "years_of_experience": 2,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "kitchen.cook",
+    "pk": 4,
+    "fields": {
+        "password": "pbkdf2_sha256$1500000$kUPYJS9UHFVKDwMO4VlXn2$FhY3M7SmuQXFDJtb3RM8YRz/u2nhlfotbJBRl9ckk0A=",
+        "last_login": "2026-12-03T08:57:27.127Z",
+        "is_superuser": false,
+        "username": "testuser",
+        "first_name": "Test",
+        "last_name": "Cook",
+        "email": "",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2026-12-03T08:44:14.031Z",
+        "years_of_experience": 0,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "kitchen.dish",
+    "pk": 1,
+    "fields": {
+        "name": "Napoleon",
+        "description": "A cake with a lot of slices",
+        "price": "15.50",
+        "dish_type": 3,
+        "cooks": [
+            3
+        ]
+    }
+},
+{
+    "model": "kitchen.dish",
+    "pk": 2,
+    "fields": {
+        "name": "Carbonara",
+        "description": "A pasta with bacon, cheese and eggs",
+        "price": "20.00",
+        "dish_type": 4,
+        "cooks": []
+    }
+},
+{
+    "model": "kitchen.dish",
+    "pk": 3,
+    "fields": {
+        "name": "Tomato soup",
+        "description": "Soup with tomato flauour",
+        "price": "10.10",
+        "dish_type": 8,
+        "cooks": [
+            2
+        ]
+    }
+},
+{
+    "model": "kitchen.dish",
+    "pk": 4,
+    "fields": {
+        "name": "Chicken currie",
+        "description": "A currie with spicy chicken",
+        "price": "25.74",
+        "dish_type": 7,
+        "cooks": [
+            3,
+            1
+        ]
+    }
+}
+]
