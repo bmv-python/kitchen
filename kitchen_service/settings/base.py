@@ -17,15 +17,14 @@ from dotenv import load_dotenv
 BASE_DIR = Path(__file__).resolve().parent.parent.parent
 
 
-load_dotenv(BASE_DIR / '.env')
+load_dotenv(BASE_DIR / ".env")
 
 
 # Quick-start development settings - unsuitable for production
 # See https://docs.djangoproject.com/en/6.1/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = os.environ.get("DJANGO_SECRET_KEY", "django-insecure-p=q0wjs*%3s@#p&qk0g-*6=_@t#ps5itc__vlw!5gwc%0-p!l8")
-
+SECRET_KEY = os.environ.get("DJANGO_SECRET_KEY")
 
 
 # Application definition
