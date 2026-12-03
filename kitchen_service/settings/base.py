@@ -24,7 +24,11 @@ load_dotenv(BASE_DIR / ".env")
 # See https://docs.djangoproject.com/en/6.1/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = os.environ.get("DJANGO_SECRET_KEY")
+SECRET_KEY = os.environ.get(
+    "DJANGO_SECRET_KEY",
+    "django-insecure-p=q0wjs*%3s@#p&qk0g-*6=_@t#ps5itc__vlw!5gwc%0-p!l8"
+)
+
 
 
 # Application definition
